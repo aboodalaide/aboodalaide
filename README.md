@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Abdulrhman Younis 👋
 
-<!--
-**aboodalaide/aboodalaide** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Software Engineering | AI | Cybersecurity
 
-Here are some ideas to get you started:
+I'm a Computer Science student at Irbid National University, Jordan, interested in software development, artificial intelligence, and cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical projects, exploring new technologies, and continuously improving my programming skills.
+
+---
+
+### 🚀 Featured Projects
+
+**[SecureLog AI](https://github.com/aboodalaide/SecureLog-AI)**
+
+- Python-based authentication log analyzer.
+- Uses rule-based detection and Isolation Forest.
+- Generates HTML reports and CSV alerts.
+
+**[DevInsight AI Lite](https://github.com/aboodalaide/DevInsight-AI-Lite)**
+
+- Python-based software development project.
+- Focused on practical programming and software engineering tasks.
+
+**[Personal Portfolio](https://aboodalaide.github.io)**
+
+- Personal website showcasing my projects, skills, and experience.
+
+---
+
+### 💻 Technical Skills
+
+- **Programming:** Python, C++, C#, Java
+- **Machine Learning:** Scikit-learn, Isolation Forest
+- **Testing:** Pytest
+- **Web Development:** HTML, CSS, JavaScript, WordPress
+- **Tools:** Git, GitHub, VS Code, Notion
+
+---
+
+### 🌱 Activities & Experience
+
+- Software Engineering and Applied AI Field Training.
+- Civil Defense Volunteer.
+- Public Relations – IEEE Student Branch.
+- Graphic Design and Printing.
+
+---
+
+### 📫 Connect With Me
+
+- **GitHub:** [@aboodalaide](https://github.com/aboodalaide)
+- **Portfolio:** [aboodalaide.github.io](https://aboodalaide.github.io)
+
+---
+
+*Always learning, building, and improving.*
